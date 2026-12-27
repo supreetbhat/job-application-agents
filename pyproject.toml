@@ -1,0 +1,21 @@
+[project]
+name = "job-application-agents"
+version = "0.1.0"
+description = "A team of agents that tailors a resume and researches the company"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "deepagents",
+    "langchain-google-genai",
+    "python-dotenv",
+]
+
+[dependency-groups]
+dev = ["pytest"]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = [".", "tests"]
+testpaths = ["tests"]
